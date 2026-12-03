@@ -63,7 +63,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -87,7 +87,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -212,8 +212,8 @@
                 "id": 152971074,
                 "language": "Starlark",
                 "license": null,
-                "last_commit": "2026-12-02T02:33:56Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T21:27:25Z",
+                "open_issues": 7,
                 "owner": "RobotLocomotion",
                 "repo": "models",
                 "stars": 58,
@@ -258,7 +258,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -303,7 +303,7 @@
                 "open_issues": 95,
                 "owner": "xArm-Developer",
                 "repo": "xarm_ros2",
-                "stars": 287,
+                "stars": 288,
                 "topics": [
                   "gazebo",
                   "robotics",
@@ -370,7 +370,7 @@
                 "open_issues": 61,
                 "owner": "lbr-stack",
                 "repo": "lbr_fri_ros2_stack",
-                "stars": 278,
+                "stars": 279,
                 "topics": [
                   "kuka",
                   "kuka-lbr-iiwa",
@@ -398,7 +398,7 @@
                 "open_issues": 61,
                 "owner": "lbr-stack",
                 "repo": "lbr_fri_ros2_stack",
-                "stars": 278,
+                "stars": 279,
                 "topics": [
                   "kuka",
                   "kuka-lbr-iiwa",
@@ -426,7 +426,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -471,7 +471,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -521,7 +521,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -545,7 +545,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -636,7 +636,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -660,7 +660,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -684,7 +684,7 @@
                 "open_issues": 95,
                 "owner": "TheRobotStudio",
                 "repo": "SO-ARM100",
-                "stars": 8281,
+                "stars": 8302,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -705,7 +705,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -729,7 +729,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -753,7 +753,7 @@
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM102",
-                "stars": 405,
+                "stars": 406,
                 "topics": [
                   "3d-printing",
                   "imitation-learning",
@@ -790,7 +790,7 @@
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM102",
-                "stars": 405,
+                "stars": 406,
                 "topics": [
                   "3d-printing",
                   "imitation-learning",
@@ -848,7 +848,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -941,7 +941,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -992,7 +992,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -1016,7 +1016,7 @@
                 "open_issues": 95,
                 "owner": "xArm-Developer",
                 "repo": "xarm_ros2",
-                "stars": 287,
+                "stars": 288,
                 "topics": [
                   "gazebo",
                   "robotics",
@@ -1041,7 +1041,7 @@
                 "open_issues": 95,
                 "owner": "xArm-Developer",
                 "repo": "xarm_ros2",
-                "stars": 287,
+                "stars": 288,
                 "topics": [
                   "gazebo",
                   "robotics",
@@ -1066,7 +1066,7 @@
                 "open_issues": 95,
                 "owner": "xArm-Developer",
                 "repo": "xarm_ros2",
-                "stars": 287,
+                "stars": 288,
                 "topics": [
                   "gazebo",
                   "robotics",
@@ -1182,7 +1182,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -1202,7 +1202,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -1237,7 +1237,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -1293,7 +1293,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -1328,7 +1328,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -1363,7 +1363,7 @@
                 "id": 1236103493,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:21:55Z",
+                "last_commit": "2026-12-03T07:16:52Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron2-robot-description",
@@ -1398,7 +1398,7 @@
                 "id": 1236103493,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:21:55Z",
+                "last_commit": "2026-12-03T07:16:52Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron2-robot-description",
@@ -1483,7 +1483,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -1518,7 +1518,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -1553,7 +1553,7 @@
                 "id": 1236103493,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:21:55Z",
+                "last_commit": "2026-12-03T07:16:52Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron2-robot-description",
@@ -1588,7 +1588,7 @@
                 "id": 1236103493,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:21:55Z",
+                "last_commit": "2026-12-03T07:16:52Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron2-robot-description",
@@ -1651,7 +1651,7 @@
                 "id": 1236103493,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:21:55Z",
+                "last_commit": "2026-12-03T07:16:52Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron2-robot-description",
@@ -1686,8 +1686,8 @@
                 "id": 152971074,
                 "language": "Starlark",
                 "license": null,
-                "last_commit": "2026-12-02T02:33:56Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T21:27:25Z",
+                "open_issues": 7,
                 "owner": "RobotLocomotion",
                 "repo": "models",
                 "stars": 58,
@@ -1711,7 +1711,7 @@
                 "open_issues": 65,
                 "owner": "tork-a",
                 "repo": "rtmros_nextage",
-                "stars": 34,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -1830,7 +1830,7 @@
                 "open_issues": 114,
                 "owner": "learnsyslab",
                 "repo": "gym-pybullet-drones",
-                "stars": 2225,
+                "stars": 2227,
                 "topics": [
                   "betaflight",
                   "control",
@@ -1866,7 +1866,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -1939,7 +1939,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -1980,11 +1980,11 @@
                 "id": 400501136,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T00:50:30Z",
-                "open_issues": 457,
+                "last_commit": "2026-12-03T07:40:11Z",
+                "open_issues": 469,
                 "owner": "google-deepmind",
                 "repo": "mujoco",
-                "stars": 18649,
+                "stars": 18680,
                 "topics": [
                   "mujoco",
                   "physics",
@@ -2110,7 +2110,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2134,7 +2134,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2158,7 +2158,7 @@
                 "open_issues": 4,
                 "owner": "Chestnut-Robotics",
                 "repo": "aero-hand-open",
-                "stars": 1127,
+                "stars": 1130,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -2179,7 +2179,7 @@
                 "open_issues": 4,
                 "owner": "Chestnut-Robotics",
                 "repo": "aero-hand-open",
-                "stars": 1127,
+                "stars": 1130,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -2196,8 +2196,8 @@
                 "id": 152971074,
                 "language": "Starlark",
                 "license": null,
-                "last_commit": "2026-12-02T02:33:56Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T21:27:25Z",
+                "open_issues": 7,
                 "owner": "RobotLocomotion",
                 "repo": "models",
                 "stars": 58,
@@ -2284,7 +2284,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2329,7 +2329,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2433,7 +2433,7 @@
                 "id": 610710481,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T06:00:55Z",
+                "last_commit": "2026-12-03T06:00:50Z",
                 "open_issues": 12,
                 "owner": "SCHUNK-SE-Co-KG",
                 "repo": "schunk_svh_ros_driver",
@@ -2454,8 +2454,8 @@
                 "id": 152971074,
                 "language": "Starlark",
                 "license": null,
-                "last_commit": "2026-12-02T02:33:56Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T21:27:25Z",
+                "open_issues": 7,
                 "owner": "RobotLocomotion",
                 "repo": "models",
                 "stars": 58,
@@ -2479,7 +2479,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2503,7 +2503,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2527,7 +2527,7 @@
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM100-101-102-Parallel-Gripper",
-                "stars": 217,
+                "stars": 219,
                 "topics": [
                   "3d-printed",
                   "3d-printing",
@@ -2569,7 +2569,7 @@
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM100-101-102-Parallel-Gripper",
-                "stars": 217,
+                "stars": 219,
                 "topics": [
                   "3d-printed",
                   "3d-printing",
@@ -2611,7 +2611,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2642,7 +2642,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2691,7 +2691,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2711,8 +2711,8 @@
                 "id": 152971074,
                 "language": "Starlark",
                 "license": null,
-                "last_commit": "2026-12-02T02:33:56Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T21:27:25Z",
+                "open_issues": 7,
                 "owner": "RobotLocomotion",
                 "repo": "models",
                 "stars": 58,
@@ -2736,7 +2736,7 @@
                 "open_issues": 83,
                 "owner": "openai",
                 "repo": "roboschool",
-                "stars": 2165,
+                "stars": 2164,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -2778,7 +2778,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2802,7 +2802,7 @@
                 "open_issues": 3,
                 "owner": "BoosterRobotics",
                 "repo": "booster_gym",
-                "stars": 309,
+                "stars": 308,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -2885,7 +2885,7 @@
                 "id": 554302047,
                 "language": "MATLAB",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T13:11:36Z",
+                "last_commit": "2026-12-02T07:14:45Z",
                 "open_issues": 21,
                 "owner": "mesh-iit",
                 "repo": "ergocub-software",
@@ -2910,7 +2910,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -2973,7 +2973,7 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2025-11-13T08:41:13Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "FFTAI",
                 "repo": "Wiki-GRx-Models",
                 "stars": 45,
@@ -2994,7 +2994,7 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2025-11-13T08:41:13Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "FFTAI",
                 "repo": "Wiki-GRx-Models",
                 "stars": 45,
@@ -3039,7 +3039,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -3139,7 +3139,7 @@
                 "open_issues": 1,
                 "owner": "Rhoban",
                 "repo": "microban",
-                "stars": 734,
+                "stars": 738,
                 "topics": [
                   "diy",
                   "electronics",
@@ -3166,7 +3166,7 @@
                 "open_issues": 1,
                 "owner": "Rhoban",
                 "repo": "microban",
-                "stars": 734,
+                "stars": 738,
                 "topics": [
                   "diy",
                   "electronics",
@@ -3190,7 +3190,7 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2025-11-13T08:41:13Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "FFTAI",
                 "repo": "Wiki-GRx-Models",
                 "stars": 45,
@@ -3211,7 +3211,7 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2025-11-13T08:41:13Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "FFTAI",
                 "repo": "Wiki-GRx-Models",
                 "stars": 45,
@@ -3273,7 +3273,7 @@
                 "id": 978715435,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:19Z",
+                "last_commit": "2026-12-03T07:31:00Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "humanoid-description",
@@ -3403,7 +3403,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -3448,7 +3448,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -3592,7 +3592,7 @@
                 "open_issues": 83,
                 "owner": "openai",
                 "repo": "roboschool",
-                "stars": 2165,
+                "stars": 2164,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -3634,7 +3634,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -3697,7 +3697,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-26T05:03:33Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "userguide-galaxea",
                 "repo": "robot_descriptions",
                 "stars": 32,
@@ -3717,7 +3717,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -3738,7 +3738,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -3759,7 +3759,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -3910,7 +3910,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -3934,7 +3934,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4021,7 +4021,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4052,7 +4052,7 @@
                 "open_issues": 70,
                 "owner": "unitreerobotics",
                 "repo": "unitree_mujoco",
-                "stars": 1319,
+                "stars": 1320,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -4073,7 +4073,7 @@
                 "open_issues": 70,
                 "owner": "unitreerobotics",
                 "repo": "unitree_mujoco",
-                "stars": 1319,
+                "stars": 1320,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -4094,7 +4094,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4118,7 +4118,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4205,7 +4205,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4229,7 +4229,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4253,7 +4253,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4277,7 +4277,7 @@
                 "open_issues": 70,
                 "owner": "unitreerobotics",
                 "repo": "unitree_mujoco",
-                "stars": 1319,
+                "stars": 1320,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -4298,7 +4298,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4343,7 +4343,7 @@
                 "open_issues": 70,
                 "owner": "unitreerobotics",
                 "repo": "unitree_mujoco",
-                "stars": 1319,
+                "stars": 1320,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:48.666Z"
@@ -4382,10 +4382,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-09T21:51:41Z",
-                "open_issues": 444,
+                "open_issues": 445,
                 "owner": "bulletphysics",
                 "repo": "bullet3",
-                "stars": 14932,
+                "stars": 14935,
                 "topics": [
                   "computer-animation",
                   "game-development",
@@ -4458,7 +4458,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4590,7 +4590,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -4611,7 +4611,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -4632,7 +4632,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -4653,7 +4653,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -4674,7 +4674,7 @@
                 "id": 757340598,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:15:01Z",
+                "last_commit": "2026-12-02T16:12:03Z",
                 "open_issues": 8,
                 "owner": "RobotnikAutomation",
                 "repo": "robotnik_description",
@@ -4720,7 +4720,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4490,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -4761,7 +4761,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -4796,7 +4796,7 @@
                 "id": 800828236,
                 "language": "CMake",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T02:39:17Z",
+                "last_commit": "2026-12-03T07:30:27Z",
                 "open_issues": 0,
                 "owner": "limxdynamics",
                 "repo": "tron1-robot-description",
@@ -4846,7 +4846,7 @@
             "open_issues": 0,
             "owner": "stephane-caron",
             "repo": "awesome-open-source-robots",
-            "stars": 329,
+            "stars": 330,
             "topics": [
               "awesome",
               "awesome-list",
@@ -4893,7 +4893,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:07:39.074Z",
+    "last_updated": "2026-12-03T07:52:41.357Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome robot descriptions (URDF, MJCF)",
@@ -4902,7 +4902,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-11T11:12:35Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "robot-descriptions",
       "repo": "awesome-robot-descriptions",
       "stars": 1712,
